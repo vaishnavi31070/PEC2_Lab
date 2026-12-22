@@ -1,327 +1,1009 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CarDekho</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+    <title>FITZONE | Personal Fitness Companion</title>
 
-        body {
-            background-color: white;
-            color: #333;
-        }
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        /* Header */
-        .top-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 40px;
-            background: white;
-        }
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-        .logo {
-            font-size: 28px;
-            font-weight: bold;
-            color: #e63946;
-        }
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 
-        .search-box input {
-            padding: 10px;
-            width: 350px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
-
-        /* Navigation */
-        .nav-bar {
-            display: flex;
-            justify-content: space-between;
-            padding: 15px 40px;
-            background: #f5f5f5;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 30px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #333;
-        }
-
-        /* Hero Section */
-        .hero {
-            height: 450px;
-            background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80");
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            padding: 40px;
-            gap: 50px;
-        }
-
-        /* Search Card */
-        .search-card {
-            background: white;
-            padding: 25px;
-            width: 300px;
-            border-radius: 10px;
-        }
-
-        .search-card h2 {
-            margin-bottom: 20px;
-        }
-
-        .car-tabs {
-            display: flex;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-
-        .car-tabs button {
-            padding: 10px;
-            background: #eee;
-            border: none;
-            border-radius: 5px;
-        }
-
-        .car-tabs button.active {
-            background: #e63946;
-            color: white;
-        }
-
-        .radio-options {
-            margin-bottom: 20px;
-        }
-
-        .radio-options label {
-            display: block;
-            margin: 10px 0;
-        }
-
-        .search-btn {
-            width: 100%;
-            padding: 12px;
-            background: #e63946;
-            color: white;
-            border: none;
-            border-radius: 5px;
-        }
-
-        .advanced {
-            display: block;
-            margin-top: 15px;
-            color: blue;
-            text-decoration: none;
-        }
-
-        /* Hero Content */
-        .hero-content {
-            color: white;
-            text-shadow: 1px 1px 5px black;
-        }
-
-        .hero-content h1 {
-            font-size: 35px;
-            margin: 15px 0;
-        }
-
-        .know-more {
-            padding: 12px 25px;
-            background: #e63946;
-            color: white;
-            border: none;
-            margin-top: 15px;
-        }
-
-        /* Promotional Section */
-        .promo-section {
-            display: flex;
-            gap: 20px;
-            padding: 30px;
-        }
-
-        .promo-card {
-            flex: 1;
-            background: #f5f5f5;
-            border-radius: 10px;
-            overflow: hidden;
-            padding-bottom: 15px;
-        }
-
-        .promo-card img {
-            width: 100%;
-            height: 150px;
-            object-fit: cover;
-        }
-
-        .promo-card h3,
-        .promo-card p {
-            padding: 10px;
-        }
-
-        /* Mobile View */
-        @media (max-width: 768px) {
-            .top-header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            .search-box input {
-                width: 100%;
-            }
-
-            .nav-bar {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            .nav-links {
-                flex-wrap: wrap;
-                gap: 15px;
-            }
-
-            .hero {
-                flex-direction: column;
-                height: auto;
-                padding: 25px;
-            }
-
-            .search-card {
-                width: 100%;
-            }
-
-            .promo-section {
-                flex-direction: column;
-            }
-        }
-
-    </style>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="top-header">
+    <!-- ================= HEADER ================= -->
 
-        <div class="logo">CarDekho</div>
+    <header class="header">
 
-        <div class="search-box">
-            <input type="text" placeholder="Search or Ask a Question">
+        <div class="logo">
+            FIT<span>ZONE</span>
         </div>
 
-        <div>
-            English | Login / Register
-        </div>
+        <nav class="navbar">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#workouts">Workouts</a>
+            <a href="#bmi">BMI Calculator</a>
+            <a href="#diet">Diet Planner</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+            🌙
+        </button>
+
+        <button class="menu-btn" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
 
     </header>
 
-    <!-- Navigation -->
-    <nav class="nav-bar">
 
-        <div class="nav-links">
-            <a href="#">NEW CARS ⌄</a>
-            <a href="#">USED CARS ⌄</a>
-            <a href="#">NEWS & REVIEWS ⌄</a>
-            <a href="#">VIDEOS ⌄</a>
-        </div>
+    <!-- ================= HOME SECTION ================= -->
 
-        <span>Select City ⌄</span>
+    <section class="home" id="home">
 
-    </nav>
+        <div class="home-content">
 
-    <!-- Hero Section -->
-    <section class="hero">
+            <span class="tagline">
+                YOUR FITNESS JOURNEY STARTS HERE
+            </span>
 
-        <!-- Search Card -->
-        <div class="search-card">
+            <h1>
+                BUILD YOUR<br>
+                <span>STRONGEST</span><br>
+                SELF.
+            </h1>
 
-            <h2>Find Your Right Car</h2>
+            <p>
+                Transform your body, strengthen your mind and
+                achieve your fitness goals with FITZONE.
+                Your personal fitness companion.
+            </p>
 
-            <div class="car-tabs">
-                <button class="active">New Car</button>
-                <button>Used Car</button>
-            </div>
+            <div class="home-buttons">
 
-            <div class="radio-options">
+                <a href="#workouts" class="btn primary-btn">
+                    Explore Workouts →
+                </a>
 
-                <label>
-                    <input type="radio" name="search" checked>
-                    By Budget
-                </label>
-
-                <label>
-                    <input type="radio" name="search">
-                    By Brand
-                </label>
+                <a href="#about" class="btn secondary-btn">
+                    Learn More
+                </a>
 
             </div>
 
-            <button class="search-btn">Search</button>
+            <div class="home-stats">
 
-            <a href="#" class="advanced">Advanced Search →</a>
+                <div>
+                    <h3>50+</h3>
+                    <p>Exercises</p>
+                </div>
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Motivation</p>
+                </div>
+
+                <div>
+                    <h3>24/7</h3>
+                    <p>Fitness Access</p>
+                </div>
+
+            </div>
 
         </div>
 
-        <!-- Hero Content -->
-        <div class="hero-content">
+        <div class="home-image">
 
-            <span>UNVEILED</span>
+            <img
+                src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern fitness gym">
 
-            <h1>Volkswagen Virtus Facelift</h1>
-
-            <p>Small Updates, Big Impact!</p>
-
-            <button class="know-more">Know More</button>
+            <div class="image-badge">
+                <span>🔥</span>
+                <div>
+                    <h4>Stay Consistent</h4>
+                    <p>Progress Every Day</p>
+                </div>
+            </div>
 
         </div>
 
     </section>
 
-    <!-- Promotional Cards -->
-    <section class="promo-section">
 
-        <div class="promo-card">
+    <!-- ================= ABOUT SECTION ================= -->
 
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80">
+    <section class="about section" id="about">
 
-            <h3>More Room for Everyone</h3>
+        <div class="section-heading">
 
-            <p>Enjoy comfortable and flexible journeys with your family.</p>
+            <span>ABOUT FITZONE</span>
 
-        </div>
+            <h2>
+                YOUR FITNESS.<br>
+                <span>YOUR RULES.</span>
+            </h2>
 
-        <div class="promo-card">
-
-            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=500&q=80">
-
-            <h3>Enjoy Effortless Drives</h3>
-
-            <p>Experience comfort and style on every drive.</p>
+            <p>
+                Fitness is not just about looking good.
+                It's about feeling stronger, healthier and happier.
+            </p>
 
         </div>
 
-        <div class="promo-card">
+        <div class="about-container">
 
-            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80">
+            <div class="about-image">
 
-            <h3>Explore New Cars</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+                    alt="Person exercising">
 
-            <p>Discover your favourite cars today.</p>
+            </div>
+
+            <div class="about-content">
+
+                <h2>
+                    Transform Your Life With
+                    <span>FITZONE</span>
+                </h2>
+
+                <p>
+                    FITZONE is your personal fitness companion
+                    designed to help you build healthy habits
+                    and achieve your fitness goals.
+                </p>
+
+                <div class="about-feature">
+
+                    <div class="feature-icon">💪</div>
+
+                    <div>
+                        <h3>Personalized Workouts</h3>
+                        <p>Explore exercises suitable for your fitness goals.</p>
+                    </div>
+
+                </div>
+
+                <div class="about-feature">
+
+                    <div class="feature-icon">🥗</div>
+
+                    <div>
+                        <h3>Healthy Nutrition</h3>
+                        <p>Discover healthy food choices and meal ideas.</p>
+                    </div>
+
+                </div>
+
+                <div class="about-feature">
+
+                    <div class="feature-icon">📊</div>
+
+                    <div>
+                        <h3>Track Your Progress</h3>
+                        <p>Monitor your daily activities and fitness goals.</p>
+                    </div>
+
+                </div>
+
+                <a href="#dashboard" class="btn primary-btn">
+                    Start Your Journey →
+                </a>
+
+            </div>
 
         </div>
 
     </section>
 
+
+    <!-- ================= WORKOUT SECTION ================= -->
+
+    <section class="workouts section" id="workouts">
+
+        <div class="section-heading">
+
+            <span>OUR WORKOUT PROGRAMS</span>
+
+            <h2>
+                FIND YOUR <span>WORKOUT</span>
+            </h2>
+
+            <p>
+                Choose your workout and start building
+                a stronger and healthier body.
+            </p>
+
+        </div>
+
+        <!-- Workout Filters -->
+
+        <div class="workout-filters">
+
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="strength">
+                Strength
+            </button>
+
+            <button class="filter-btn" data-category="cardio">
+                Cardio
+            </button>
+
+            <button class="filter-btn" data-category="yoga">
+                Yoga
+            </button>
+
+            <button class="filter-btn" data-category="weightloss">
+                Weight Loss
+            </button>
+
+        </div>
+
+
+        <!-- Workout Cards -->
+
+        <div class="workout-container">
+
+            <div class="workout-card" data-category="strength">
+
+                <img
+                    src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80"
+                    alt="Strength training">
+
+                <div class="workout-info">
+
+                    <span>STRENGTH</span>
+
+                    <h3>Muscle Building</h3>
+
+                    <p>Build strength and develop your muscles.</p>
+
+                    <div class="workout-meta">
+                        <span>⏱ 45 Minutes</span>
+                        <span>🔥 Medium</span>
+                    </div>
+
+                    <button class="btn workout-btn"
+                        data-workout="Muscle Building">
+                        Explore Workout →
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="workout-card" data-category="cardio">
+
+                <img
+                    src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=600&q=80"
+                    alt="Cardio training">
+
+                <div class="workout-info">
+
+                    <span>CARDIO</span>
+
+                    <h3>Cardio Training</h3>
+
+                    <p>Improve endurance and cardiovascular fitness.</p>
+
+                    <div class="workout-meta">
+                        <span>⏱ 30 Minutes</span>
+                        <span>🔥 High</span>
+                    </div>
+
+                    <button class="btn workout-btn"
+                        data-workout="Cardio Training">
+                        Explore Workout →
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="workout-card" data-category="yoga">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80"
+                    alt="Yoga exercise">
+
+                <div class="workout-info">
+
+                    <span>YOGA</span>
+
+                    <h3>Yoga & Meditation</h3>
+
+                    <p>Improve flexibility and relax your mind.</p>
+
+                    <div class="workout-meta">
+                        <span>⏱ 25 Minutes</span>
+                        <span>🔥 Easy</span>
+                    </div>
+
+                    <button class="btn workout-btn"
+                        data-workout="Yoga & Meditation">
+                        Explore Workout →
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="workout-card" data-category="weightloss">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517838277536-f2b6b1e5a7a5?auto=format&fit=crop&w=600&q=80"
+                    alt="Weight loss training">
+
+                <div class="workout-info">
+
+                    <span>WEIGHT LOSS</span>
+
+                    <h3>Fat Burning</h3>
+
+                    <p>Stay active and improve your overall fitness.</p>
+
+                    <div class="workout-meta">
+                        <span>⏱ 35 Minutes</span>
+                        <span>🔥 High</span>
+                    </div>
+
+                    <button class="btn workout-btn"
+                        data-workout="Fat Burning">
+                        Explore Workout →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BMI CALCULATOR ================= -->
+
+    <section class="bmi section" id="bmi">
+
+        <div class="section-heading">
+
+            <span>HEALTH CHECK</span>
+
+            <h2>
+                BMI <span>CALCULATOR</span>
+            </h2>
+
+            <p>
+                Check your Body Mass Index and understand
+                your weight category.
+            </p>
+
+        </div>
+
+
+        <div class="bmi-container">
+
+            <div class="bmi-content">
+
+                <h2>Know Your Body Better</h2>
+
+                <p>
+                    Your BMI is an initial screening measure
+                    based on your height and weight.
+                </p>
+
+                <ul>
+                    <li>✓ Understand your BMI category</li>
+                    <li>✓ Monitor your health indicators</li>
+                    <li>✓ Set realistic fitness goals</li>
+                </ul>
+
+                <img
+                    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85"
+                    alt="Fitness training">
+
+            </div>
+
+
+            <div class="bmi-calculator">
+
+                <h2>BMI Calculator</h2>
+
+                <form id="bmiForm">
+
+                    <label for="bmiAge">Age</label>
+
+                    <input
+                        type="number"
+                        id="bmiAge"
+                        placeholder="Enter your age"
+                        min="2"
+                        max="120"
+                        required>
+
+
+                    <label for="bmiGender">Gender (Optional)</label>
+
+                    <select id="bmiGender">
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+
+
+                    <label for="bmiHeight">Height (cm)</label>
+
+                    <input
+                        type="number"
+                        id="bmiHeight"
+                        placeholder="Enter height in cm"
+                        min="50"
+                        max="250"
+                        step="0.1"
+                        required>
+
+
+                    <label for="bmiWeight">Weight (kg)</label>
+
+                    <input
+                        type="number"
+                        id="bmiWeight"
+                        placeholder="Enter weight in kg"
+                        min="10"
+                        max="500"
+                        step="0.1"
+                        required>
+
+
+                    <button type="submit" class="btn primary-btn">
+                        Calculate BMI
+                    </button>
+
+                </form>
+
+                <div id="bmiResult" class="result-box" aria-live="polite">
+                    Your BMI result will appear here.
+                </div>
+
+                <p class="health-note">
+                    BMI is a screening tool, not a medical diagnosis.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DIET PLANNER ================= -->
+
+    <section class="diet section" id="diet">
+
+        <div class="section-heading">
+
+            <span>HEALTHY EATING</span>
+
+            <h2>
+                EAT SMART. <span>LIVE STRONG.</span>
+            </h2>
+
+            <p>
+                Discover healthy meal ideas to support
+                your fitness journey.
+            </p>
+
+        </div>
+
+
+        <div class="diet-container">
+
+            <div class="diet-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=600&q=85"
+                    alt="Healthy breakfast">
+
+                <div class="diet-info">
+
+                    <span>🍳 BREAKFAST</span>
+
+                    <h3>Healthy Morning</h3>
+
+                    <p>
+                        Oatmeal, fruits, eggs and nutritious
+                        breakfast options.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="diet-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=85"
+                    alt="Healthy lunch">
+
+                <div class="diet-info">
+
+                    <span>🥗 LUNCH</span>
+
+                    <h3>Balanced Lunch</h3>
+
+                    <p>
+                        Vegetables, whole grains and
+                        protein-rich meals.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="diet-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=85"
+                    alt="Healthy dinner">
+
+                <div class="diet-info">
+
+                    <span>🍽 DINNER</span>
+
+                    <h3>Light Dinner</h3>
+
+                    <p>
+                        Balanced and nutritious dinner
+                        ideas for your daily routine.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Water Tracker -->
+
+        <div class="water-tracker">
+
+            <div class="water-icon">💧</div>
+
+            <div class="water-content">
+
+                <h3>Daily Water Tracker</h3>
+
+                <p>Keep track of your daily water intake.</p>
+
+                <h2>
+                    <span id="waterCount">0</span>
+                    / 8 Glasses
+                </h2>
+
+                <div class="water-progress">
+
+                    <div id="waterProgress"></div>
+
+                </div>
+
+                <button class="btn primary-btn" id="addWater">
+                    + Add One Glass
+                </button>
+
+                <button class="btn secondary-btn" id="resetWater">
+                    Reset
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FITNESS DASHBOARD ================= -->
+
+    <section class="dashboard section" id="dashboard">
+
+        <div class="section-heading">
+
+            <span>YOUR FITNESS JOURNEY</span>
+
+            <h2>
+                FITNESS <span>DASHBOARD</span>
+            </h2>
+
+            <p>
+                Track your daily activity and stay motivated.
+            </p>
+
+        </div>
+
+
+        <div class="dashboard-container">
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">🔥</div>
+
+                <h3>Calories Burned</h3>
+
+                <h2>
+                    <span id="caloriesValue">0</span>
+                    <small>kcal</small>
+                </h2>
+
+                <p>Daily activity estimate</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">👟</div>
+
+                <h3>Daily Steps</h3>
+
+                <h2>
+                    <span id="stepsValue">0</span>
+                </h2>
+
+                <p>Steps completed</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">⏱️</div>
+
+                <h3>Workout Time</h3>
+
+                <h2>
+                    <span id="minutesValue">0</span>
+                    <small>min</small>
+                </h2>
+
+                <p>Exercise duration</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Update Daily Activity -->
+
+        <div class="activity-update">
+
+            <h3>Update Your Daily Activity</h3>
+
+            <form id="activityForm">
+
+                <div class="activity-input">
+
+                    <label for="stepsInput">Steps</label>
+
+                    <input
+                        type="number"
+                        id="stepsInput"
+                        min="0"
+                        placeholder="Enter steps"
+                        required>
+
+                </div>
+
+
+                <div class="activity-input">
+
+                    <label for="caloriesInput">Calories Burned</label>
+
+                    <input
+                        type="number"
+                        id="caloriesInput"
+                        min="0"
+                        placeholder="Enter calories"
+                        required>
+
+                </div>
+
+
+                <div class="activity-input">
+
+                    <label for="minutesInput">Workout Minutes</label>
+
+                    <input
+                        type="number"
+                        id="minutesInput"
+                        min="0"
+                        placeholder="Enter minutes"
+                        required>
+
+                </div>
+
+
+                <button type="submit" class="btn primary-btn">
+                    Update Dashboard
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Fitness Goal -->
+
+        <div class="goal-section">
+
+            <h3>🎯 Your Daily Step Goal</h3>
+
+            <p>Target: 10,000 Steps</p>
+
+            <div class="goal-progress">
+
+                <div id="goalProgress"></div>
+
+            </div>
+
+            <h4 id="goalText">0% Completed</h4>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WORKOUT TIMER ================= -->
+
+    <section class="timer-section section" id="timer">
+
+        <div class="section-heading">
+
+            <span>STAY FOCUSED</span>
+
+            <h2>
+                WORKOUT <span>TIMER</span>
+            </h2>
+
+            <p>
+                Stay focused and make every second count.
+            </p>
+
+        </div>
+
+
+        <div class="timer-container">
+
+            <div class="timer-icon">⏱️</div>
+
+            <h2 id="timerDisplay">00:00</h2>
+
+            <p>YOUR WORKOUT TIME</p>
+
+            <div class="timer-buttons">
+
+                <button class="btn primary-btn" id="startTimer">
+                    Start
+                </button>
+
+                <button class="btn secondary-btn" id="pauseTimer">
+                    Pause
+                </button>
+
+                <button class="btn secondary-btn" id="resetTimer">
+                    Reset
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MOTIVATION SECTION ================= -->
+
+    <section class="motivation">
+
+        <div class="motivation-content">
+
+            <span>YOUR ONLY COMPETITION IS YOU</span>
+
+            <h2>
+                DON'T STOP WHEN<br>
+                YOU'RE TIRED.<br>
+                <span>STOP WHEN YOU'RE DONE.</span>
+            </h2>
+
+            <a href="#workouts" class="btn primary-btn">
+                Start Working Out →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>
+                LET'S TALK <span>FITNESS</span>
+            </h2>
+
+            <p>
+                Have questions or suggestions?
+                We'd love to hear from you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h2>Connect With Us</h2>
+
+                <p>
+                    Take the first step towards a healthier
+                    lifestyle. We're here to support your journey.
+                </p>
+
+                <div class="contact-detail">
+                    📧 support@fitzone.com
+                </div>
+
+                <div class="contact-detail">
+                    📍 Your Fitness Journey Starts Here
+                </div>
+
+                <div class="contact-detail">
+                    💪 Stay Strong. Stay Healthy.
+                </div>
+
+            </div>
+
+
+            <div class="contact-form">
+
+                <form id="contactForm">
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        placeholder="Your Name"
+                        required>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        placeholder="Your Email"
+                        required>
+
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        placeholder="Subject"
+                        required>
+
+                    <textarea
+                        id="contactMessage"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message →
+                    </button>
+
+                </form>
+
+                <p id="contactResult" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+
+                FIT<span>ZONE</span>
+
+                <p>
+                    Your personal fitness companion.
+                    Build strength, improve health and
+                    transform your lifestyle.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#workouts">Workouts</a>
+                <a href="#bmi">BMI Calculator</a>
+                <a href="#diet">Diet Planner</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Fitness Tools</h3>
+
+                <a href="#dashboard">Dashboard</a>
+                <a href="#timer">Workout Timer</a>
+                <a href="#diet">Water Tracker</a>
+                <a href="#contact">Contact Us</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 FITZONE. All Rights Reserved.
+            </p>
+            <p>
+                Your Personal Fitness
+            </p>
+            <p>
+                Designed with 💚 for Fitness Lovers.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <!-- link: https://chatgpt.com/s/t_6b2a228aeb04819188d68495b67536db -->
 </body>
+
 </html>
